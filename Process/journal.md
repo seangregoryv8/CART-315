@@ -665,11 +665,8 @@ To help direct the player’s movement and make the objective clearer, I introdu
 
 ## Using Lighting to Reinforce Direction
 
-Lighting played an important role in strengthening player guidance. I added two strong spotlights: one directed toward the player’s starting position and another aimed toward the mansion area (or intended focal point). These lights serve as visual anchors, drawing the player’s attention and reinforcing the direction they should move in. By combining lighting with environmental cues like the path and fence, I was able to create a clearer and more intuitive navigation experience.
-
-## Creating a Sense of World Boundaries
-
-Finally, I used Unity’s terrain sculpting tools to build up mountains and elevated landscapes around the outer edges of the map. This was an important step in making the environment feel complete and grounded. Without these boundaries, the terrain risked feeling like a floating platform or an unfinished space. The addition of mountains helped enclose the environment in a natural way, giving the impression that the playable area exists within a larger world. It also subtly prevents the player from straying too far off course while maintaining immersion.
+Lighting played an important role in str
+<img src="./therapyRoom2.png" width=1000>he environment in a natural way, giving the impression that the playable area exists within a larger world. It also subtly prevents the player from straying too far off course while maintaining immersion.
 
 ## Reflection on Progress
 
@@ -715,8 +712,11 @@ As you see what's directly in front of you, thick trees block out most ways, exc
 
 You freak out, wondering where you are, but then he begins to speak, and he speaks... elequantly, almost too elequantly. You're put off by this, but experience a strange sense of calm with him. He speaks with strange sentences, like those you may hear in novels, or childrens books like Alice in Wonderland, which makes him feel a lot more extraterrestrial or eldritch. Whether you choose to skip his dialogue or not, he will eventually retreat back to his little corner, not needing to move anywhere else. If you choose to speak to him again, he'll further speak out against you, announcing his superiority and intellectuality towards you, making you not really like him as much. However, from what you gathered from him, it became obvious: he brought you here on purpose, alongside mentions of "pretty little souls" trapped in the mansion you saw when you first got here. He may seem puny and weird, but if he managed to bring you here without you even realizing, he must be incredibly powerful, so you figure that you might as well just obey him and enter within the house.
 
-You go inside, seeing a strange figure just ahead of this wooden mansion: he wears the uniform of a soldier of old, with bandages covering his entire head, you unable to even tell who he could even be, even if you may have recognized him from a time past. You may further explore down, where you may see a wall hiding a strange tombstone, or explore the other two floors, one looking bare, and the top housing a deck taht you can view the entire forest from, alongside the mad god itself.
+<img src="./1.png" width=1000>
 
+You go inside, seeing a strange figure just ahead of this wooden mansion: he wears the uniform of a soldier of old, with bandages covering his entire head, you unable to even tell who he could even be, even if you may have recognized him from a time past. You may further explore down, where you may see a wall hiding a strange tombstone, or explore the other two floors, one looking bare, and the top housing a deck that you can view the entire forest from, alongside the mad god itself.
+
+<img src="./2.png" width=1000>
 You enter back down, and notice a strange blue light illuminating a door to the left of the first floor of the mansion. You enter inside, and see a set of pews with a lectern, possibly some sort of therapy room you gather, it's impossible to tell.
 
 Either way, as you passed by, you saw a strange prompt, asking you to press a button to speak to him. You decide to do so, seeing no other options ahead of you.
@@ -734,3 +734,7 @@ You do not know what awaits you... perhaps you can help more before the Mad God 
 ## Process
 
 I really do like the story and subtle nods we have sprinkled throughout, having even developed a unique artstyle thanks to Bianca's drawings of the mad god and the soldiers.
+
+Overall, as a good reflection of everything, I do believe that we snagged an amazing balance between functionality and appearance with this. The mansion looks awesome, and I learned a lot through good game design on guiding people on where to go. As well, we were able to balance that with good, yet intentionally vague, design philosophies that guided the players where we needed them to be guided.
+
+I'm very happy with where everything ended up.
