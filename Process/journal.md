@@ -674,3 +674,63 @@ Finally, I used Unity’s terrain sculpting tools to build up mountains and elev
 ## Reflection on Progress
 
 Overall, this week’s work focused on transforming the environment from a basic prototype into a more immersive and intentional space. By expanding the terrain, adding vegetation, refining structures, and using lighting and terrain design strategically, I was able to create a stronger sense of atmosphere and direction. These changes not only improve the visual quality of the scene but also enhance the player’s experience by making the world feel more believable and easier to navigate.
+
+# Week 11 - April 9, 2026
+
+As the project approaches its final stage, this week focused on consolidating the various systems I’ve been developing into a more cohesive and intentional experience. Up until now, much of the work existed as interconnected but somewhat isolated components—AI dialogue generation, text-to-speech playback, environmental design, and interaction systems. This week marked the transition from experimentation toward unification, where the goal was to ensure that all of these elements work together seamlessly as part of a singular gameplay loop.
+
+A major area of focus was refining the interaction pipeline between the player and the AI-driven NPC. Rather than simply triggering isolated voice lines, I began shaping the system into a more complete conversational structure, where input, response generation, and audio playback feel like parts of a continuous exchange. This aligns more closely with the idea of a “therapy session” mechanic, where the player engages with the soldier not just as a reactive entity, but as a character with memory, instability, and evolving responses. The intention here is to move beyond novelty and toward something that feels psychologically engaging and narratively grounded.
+
+Additionally, most of said time was spent working upon the "aggression" system, where I made sure the AI and you could have a proper conversation before a fight would fully break out and the soldier would try to kill you. Thanks to Biancas idea, which actually involved tying the system to a "sanity" meter, which would directly change the AIs top_p score and make its answers more manic the higher the score, it actually ended up working after a couple days of troubleshooting.
+
+In parallel, I continued optimizing the performance of the system, particularly addressing the delays caused by AI response generation and text-to-speech processing. This included experimenting with techniques such as preloading models, reducing unnecessary processing steps, and restructuring how dialogue is generated and delivered. While latency remains a challenge, the system is now significantly more responsive than before, making real-time interaction feel more viable within the constraints of the project.
+
+This week also involved reflecting on how the environment supports the core experience. The mansion is no longer just a constructed space, but a stage for interaction—its layout, lighting, and isolation all contribute to the tone of the encounter. The therapy room in particular now functions as a focal point, both mechanically and narratively, reinforcing the idea of confrontation, introspection, and unease. The surrounding environment serves to guide the player into this space, framing the interaction as something deliberate rather than incidental.
+
+In the context of the course structure, this week represents the shift from iterative prototyping into final synthesis. Each previous prototype contributed a piece—AI behavior, environmental storytelling, interaction systems—and this phase is about layering them into a refined, playable experience. The project is evolving into a vertical slice that demonstrates not only technical integration, but also a clear conceptual direction: an AI-driven interaction centered on trauma, perception, and fragmented communication.
+
+Looking ahead, for some more expansive parts of our game, I definitely want more soldiers scattered around for you to talk to. It, at the moment, does feel slightly isolating with a mansion housing a singular soldier within.
+
+Plus, I also want more guidances of what to do, from how the controls operate to what is actually possible to do in the game. Systems are not as explained as I would've wanted them to be, and I wanted to possibly change that by adding in more prompts and guides, within the mad-god style of belittlement and an outer-wordly experience.
+
+## Everything that's been done so far
+
+Overall, however, I'm really proud of what I was able to accomplish throughout this entire journey of creating this game.
+
+Easily the most fun thing for me, and the thing I realized I love doing with 3D engines, is environment design. The crafting of the mansion itself was a very intricate process for me, one that utilized some of my best skills as an artist: mathematics to break down how the walls would look, proper lighting to illuminate while still keeping the eerie sensation, and figuring out new systems, packing each one with neat little details throughout everything.
+
+
+
+# Final week - April 16, 2026
+
+After everything, with some subtle bug fixes and better tracking, I do believe we have a solid prototype.
+
+## Exploration
+
+I believe I created subtle systems that allowed the player to know where they want to go throughout the little story we crafted.
+
+When you load in, you're presented with a fence behind you, one that suggests you snuck in here, or got teleported, it lets the imagination go wild. It's closed, and there's no way to get out, so you figure you're stuck, and may as well move forward.
+
+As you see what's directly in front of you, thick trees block out most ways, except for the way forward, which houses an ominous-looking structure: a three-story mansion. The only two exterior lights are pointed at you and the mansion, so your brain immediately figures that the mansion is where to go. As you move forward for just a few steps, you notice a strange skeleton-arachnid creature hiding a bit in the bushes, but you can barely comprehend it as he then rushes straight towards you.
+
+You freak out, wondering where you are, but then he begins to speak, and he speaks... elequantly, almost too elequantly. You're put off by this, but experience a strange sense of calm with him. He speaks with strange sentences, like those you may hear in novels, or childrens books like Alice in Wonderland, which makes him feel a lot more extraterrestrial or eldritch. Whether you choose to skip his dialogue or not, he will eventually retreat back to his little corner, not needing to move anywhere else. If you choose to speak to him again, he'll further speak out against you, announcing his superiority and intellectuality towards you, making you not really like him as much. However, from what you gathered from him, it became obvious: he brought you here on purpose, alongside mentions of "pretty little souls" trapped in the mansion you saw when you first got here. He may seem puny and weird, but if he managed to bring you here without you even realizing, he must be incredibly powerful, so you figure that you might as well just obey him and enter within the house.
+
+You go inside, seeing a strange figure just ahead of this wooden mansion: he wears the uniform of a soldier of old, with bandages covering his entire head, you unable to even tell who he could even be, even if you may have recognized him from a time past. You may further explore down, where you may see a wall hiding a strange tombstone, or explore the other two floors, one looking bare, and the top housing a deck taht you can view the entire forest from, alongside the mad god itself.
+
+You enter back down, and notice a strange blue light illuminating a door to the left of the first floor of the mansion. You enter inside, and see a set of pews with a lectern, possibly some sort of therapy room you gather, it's impossible to tell.
+
+Either way, as you passed by, you saw a strange prompt, asking you to press a button to speak to him. You decide to do so, seeing no other options ahead of you.
+
+"The voices, the shellings, it's all here. Stay back!"
+
+You can see he is unwell, and can hear that he's about to snap. Maybe he's disoriented, cannot see, but has eyes nonetheless. You try to speak to him, but find that your words are not resonating with him. Eventually, he snaps at you, yelling at you to shut up, before pulling out his rifle, one you had not even noticed, for his back never turned to you. He's a soldier, he knows better than to turn his back upon a potential threat.
+
+A brief firefight ensues, where he tries to gun you down in a blind rage, and you must subdue him. Eventually, unable to take any more, he drops his weapon, panting, exhausted from all the fighting. You approach him again, holstering your rifle, and begin to speak to him. You notice of his trigger words, his instability, and other parts of him. He sometimes repeats what you say in a clumsy mess, other times he lays out little parts of his backstory in a clutter, and other times he may be more hostile if you misspeak. You must communicate clearly with him, and try to get him to follow you. You genuinely want to help him, and remember of the room you explored before: a therapy room possibly. You remember the mad god wanted you to kill him, but you wouldn't do that to such a broken man... would you?
+
+If you do not, and talk correctly, he will begin to follow you, and you can lead him to the therapy room. Once there, gunshots echo through your mind as you seem to be transported into a strange new world, almost as if you entered into the mind of the soldier itself. You read out his diary, mentioning different days and of what he experiences, before having to rapidly escape out of the maze that made up his very mind, cluttered with shellshock, to reach the end. You're given a strange polaroid, one that remembers him, when he may have died perhaps... You snap the photo, and in a blink... he has been released...
+
+You do not know what awaits you... perhaps you can help more before the Mad God notices, or perhaps he will simply blink you out of existence itself... it is all uncertain, but all you can comprehend is the mansion of madness, and the shellings that keep the very same soldiers up at night...
+
+## Process
+
+I really do like the story and subtle nods we have sprinkled throughout, having even developed a unique artstyle thanks to Bianca's drawings of the mad god and the soldiers.
